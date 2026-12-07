@@ -1,0 +1,7 @@
+/target
+/target_dist
+/dist
+/Release
+*.exe
+*.pdb
+.idea/
